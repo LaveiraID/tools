@@ -1,0 +1,26 @@
+
+# Secrets dan konfigurasi pribadi
+.env
+.env.*
+!.env.example
+config.php
+*.secret
+*.key
+
+# Database lokal
+*.sqlite
+*.sqlite3
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
+
+# File sementara
+*.log
+tmp/
